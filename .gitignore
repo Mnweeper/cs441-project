@@ -1,0 +1,36 @@
+# --- data (never commit audio, model weights, or caches) ---
+data/raw/
+data/processed/
+data/test/*
+!data/test/manifest.example.csv
+!data/test/.gitkeep
+data/metadata/
+!data/**/.gitkeep
+
+# --- environments / caches ---
+.venv/
+.cache/
+.tmp/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- large artifacts ---
+results/cache/
+results/embeddings/
+*.npz
+*.pt
+*.bin
+*.mp3
+*.wav
+*.flac
+*.ogg
+
+# --- editor / OS ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- secrets ---
+.env

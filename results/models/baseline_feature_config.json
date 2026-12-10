@@ -1,0 +1,18 @@
+{
+  "mfcc": {
+    "sample_rate": 22050,
+    "n_mfcc": 20,
+    "n_fft": 2048,
+    "hop_length": 512,
+    "clip_seconds": 30,
+    "include_extras": false,
+    "extras": [
+      "spectral_centroid",
+      "zero_crossing_rate",
+      "spectral_rolloff"
+    ],
+    "dim": 40,
+    "pooling": "mean+std over time"
+  },
+  "scaler": "StandardScaler fitted on train split"
+}

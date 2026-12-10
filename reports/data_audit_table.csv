@@ -1,0 +1,9 @@
+target_label,fma_genre_id,fma_title,all_tracks,small,medium,small_medium,artists_sm
+punk_rock,25,Punk,5421,167,1871,2038,416
+post_punk,89,Post-Punk,1858,87,558,645,149
+shoegaze,359,Shoegaze,762,24,205,229,78
+post_rock,26,Post-Rock,1477,94,266,360,71
+progressive_rock,98,Progressive,795,65,212,277,58
+noise_rock,53,Noise-Rock,1866,32,270,302,88
+psychedelic_rock,58,Psych-Rock,2502,69,555,624,131
+indie_rock,66,Indie-Rock,5432,219,1074,1293,300

@@ -1,0 +1,22 @@
+{
+  "statistic": "corpus-level macro F1 (B - A)",
+  "difference": 0.02280568968068966,
+  "bootstrap_mean": 0.02316086197218607,
+  "ci95_low": -0.015440730873168471,
+  "ci95_high": 0.0628382129461795,
+  "p_value": 0.254,
+  "n_resamples": 2000,
+  "resampling_unit": "artist",
+  "n_resampling_units": 20,
+  "macro_f1_a": 0.18379363691863693,
+  "macro_f1_b": 0.2065993265993266,
+  "track_level_bootstrap": {
+    "difference": 0.0482568027210884,
+    "ci95_low": -0.003869047619047661,
+    "ci95_high": 0.09944834183673464,
+    "p_value": 0.066,
+    "n_resamples": 2000,
+    "per_track_mean_a": 0.2636904761904762,
+    "per_track_mean_b": 0.3119472789115646
+  }
+}

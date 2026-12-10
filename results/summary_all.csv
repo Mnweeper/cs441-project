@@ -1,0 +1,6 @@
+split,variant,model,n_train,n_eval,thresholds,macro_f1,micro_f1,macro_ap,micro_ap,labels_per_track_true,labels_per_track_pred,empty_predictions,source
+val,baseline_balanced,baseline_mfcc_lr,1671,429,0.44,0.2908,0.3308,0.2636,0.2410,1.31,3.67,1,baseline_balanced_val.json
+val,baseline,baseline_mfcc_lr,1671,429,0.12,0.3062,0.4035,0.2592,0.3861,1.31,3.43,0,baseline_val.json
+val,baseline,baseline,,429,0.12,0.3062,0.4035,0.2592,0.3861,1.31,3.43,0,baseline_val_eval.json
+val,mert_mlp,mert_mlp,1671,429,0.07,0.3312,0.4313,0.2935,0.4219,1.31,2.59,1,mert_mlp_val.json
+val,mert_mlp,mert_mlp,,429,0.07,0.3312,0.4313,0.2935,0.4219,1.31,2.59,1,mert_mlp_val_eval.json

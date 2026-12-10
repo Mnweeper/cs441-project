@@ -1,0 +1,18 @@
+target_genre,fma_genre_id,fma_title,full_tracks,small_tracks,medium_tracks,sm_tracks,sm_artists,status
+punk rock,25,Punk,5421,167,1871,2038,416,keep
+post-punk,89,Post-Punk,1858,87,558,645,149,keep
+post-rock,26,Post-Rock,1477,94,266,360,71,keep
+shoegaze,359,Shoegaze,762,24,205,229,78,keep
+progressive rock,98,Progressive,795,65,212,277,58,keep
+noise rock,53,Noise-Rock,1866,32,270,302,88,keep
+psychedelic rock,58,Psych-Rock,2502,69,555,624,131,keep
+indie rock,66,Indie-Rock,5432,219,1074,1293,300,keep
+garage rock,85,Garage,3373,151,1183,1334,239,keep
+power pop,111,Power-Pop,1003,96,449,545,74,keep
+hardcore punk,109,Hardcore,1329,90,530,620,116,keep
+no wave,71,No Wave,600,10,137,147,32,thin
+space rock,113,Space-Rock,484,27,130,157,26,drop
+krautrock,36,Krautrock,688,10,72,82,14,drop
+grunge,,,0,0,0,0,0,ABSENT from FMA taxonomy
+math rock,,,0,0,0,0,0,ABSENT from FMA taxonomy
+emo,,,0,0,0,0,0,ABSENT from FMA taxonomy

@@ -1,0 +1,71 @@
+# CS 441 final project configuration.
+# All paths are relative to the repository root unless absolute.
+
+project:
+  name: rock-subgenre-classifier
+  seed: 441
+
+paths:
+  # FMA metadata + audio locations (not committed; see README "Data" section)
+  metadata_zip: data/metadata/fma_metadata.zip
+  audio_dir: data/raw/fma_medium
+  processed_dir: data/processed
+  test_dir: data/test
+  results_dir: results
+  reports_dir: reports
+
+labels:
+  # Final label set, frozen 2026-11-26 after the FMA metadata audit.
+  # Grunge / Math Rock / Emo are absent from FMA's taxonomy and were dropped.
+  names:
+    - punk_rock
+    - post_punk
+    - shoegaze
+    - post_rock
+    - progressive_rock
+    - noise_rock
+    - psychedelic_rock
+    - indie_rock
+  # FMA genre id for each label (see data/metadata/fma_metadata/genres.csv)
+  fma_genre_ids:
+    punk_rock: 25
+    post_punk: 89
+    shoegaze: 359
+    post_rock: 26
+    progressive_rock: 98
+    noise_rock: 53
+    psychedelic_rock: 58
+    indie_rock: 66
+
+audio:
+  mert_sample_rate: 24000   # MERT-v1-95M is trained at 24 kHz
+  mfcc_sample_rate: 22050   # librosa default, used by the baseline only
+  clip_seconds: 30          # FMA clips are 30 s; test clips must match
+  window_seconds: 10        # MERT window length before mean pooling
+
+split:
+  val_fraction: 0.2
+  seed: 441
+  stratify_by: artist
+
+baseline:
+  n_mfcc: 20
+  C: 1.0
+  class_weight: null        # set to "balanced" for variant B1
+
+mlp:
+  # chosen on validation macro AP (see scripts/sweep_mlp.py, results/sweep_mlp.json)
+  hidden_dim: 128
+  dropout: 0.4
+  lr: 0.001
+  batch_size: 32
+  max_epochs: 50
+  early_stop_patience: 10
+  weight_decay: 0.0001
+  selection_metric: macro_ap
+  pos_weight: 0.0
+
+thresholds:
+  mode: fixed               # fixed | val_global | val_per_class
+  fixed_value: 0.5
+  tune_grid: [0.01, 0.95, 0.01]
